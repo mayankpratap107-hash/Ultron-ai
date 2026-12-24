@@ -1,0 +1,6 @@
+{
+  "name": "ULTRON",
+  "description": "Futuristic Android personal AI assistant with crimson holographic core, Hindi/English/Hinglish voice control, Accessibility automation, persistent memory sync, Voice Studio, and YouTube Creator workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

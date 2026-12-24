@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ULTRON</string>
+    <string name="accessibility_service_label">ULTRON Control Engine</string>
+    <string name="accessibility_service_description">Enables ULTRON to read active app labels and on-screen controls locally so it can assist with voice-authorized navigation, scrolling, tapping, and text entry. External screen transmission is disabled by default.</string>
+    <string name="notif_channel_wake_name">ULTRON Wake Engine</string>
+    <string name="notif_channel_wake_desc">Active while listening for the HEY ULTRON wake phrase.</string>
+    <string name="notif_wake_title">ULTRON Standby Active</string>
+    <string name="notif_wake_body">Listening locally for HEY ULTRON</string>
+    <string name="notif_action_stop">STOP</string>
+    <string name="notif_action_listen">LISTEN</string>
+    <string name="firebase_disabled_notice">Local Mode: Cloud Gemini AI &amp; sync require enabling Firebase in setup.</string>
+</resources>
